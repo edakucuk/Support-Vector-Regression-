@@ -1,7 +1,9 @@
 # 🏗️ Predicting Concrete Compressive Strength Using Support Vector Regression (SVR)
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
+
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Latest-orange.svg)](https://scikit-learn.org/)
+
 [![Status](https://img.shields.io/badge/Status-Completed-success.svg)]()
 
 ## 📌 Project Overview
